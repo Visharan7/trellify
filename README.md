@@ -70,6 +70,6 @@ Then open:
 - User authentication
 - Backend + database storage
 
-Author
+Developed by
 Vishwaja S
 Trellify © 2025
