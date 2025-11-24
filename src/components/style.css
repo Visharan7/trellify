@@ -1,0 +1,84 @@
+.board-container {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #fdf6ff;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #c06ccf;
+  margin-bottom: 20px;
+}
+
+.task-input {
+  margin-bottom: 20px;
+}
+
+.task-input input {
+  padding: 10px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #e6c7ee;
+}
+
+.task-input button {
+  padding: 10px 16px;
+  border: none;
+  background: #d69bf3;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.task-input button:hover {
+  background: #c680e6;
+}
+
+.columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.column {
+  width: 32%;
+  background: #fffaff;
+  border: 2px solid #f0dbf7;
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 350px;
+}
+
+.column h2 {
+  margin-top: 0;
+  color: #b968c7;
+}
+
+.task {
+  background: #f7e3ff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: grab;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #c2466e;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: red;
+}
+
