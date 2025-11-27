@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/trellify/static/css/main.38f6a73f.css",
+    "main.js": "/trellify/static/js/main.b850927d.js",
+    "index.html": "/trellify/index.html",
+    "main.38f6a73f.css.map": "/trellify/static/css/main.38f6a73f.css.map",
+    "main.b850927d.js.map": "/trellify/static/js/main.b850927d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38f6a73f.css",
+    "static/js/main.b850927d.js"
+  ]
+}
